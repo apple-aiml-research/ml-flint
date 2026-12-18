@@ -191,12 +191,12 @@ sup { line-height: 0; }
 .button.soon { border-style: dashed; border-color: var(--heading); background: transparent; color: var(--muted); box-shadow: none; cursor: default; }
 .button.soon:hover, .button.soon:active { transform: none; box-shadow: none; }
 .button.soon small { margin-left: 0.15em; font-size: 0.72em; font-weight: 600; }
-/* The paper's BibTeX entry (build.ts), last on the page, as a reference is: in a box of the ink as wide as its longest
-   line, up to the column's width, at about the size of the lab's other entries, so that on a computer its lines stand
-   as they are written; a line too long for the box goes on under its field's value, and only a word longer than a
-   whole line is broken. With the page's script, a pill in its top corner copies it, the first lines running short of
-   the pill rather than under it. */
-.bibtex { position: relative; width: fit-content; max-width: 100%; }
+/* The paper's BibTeX entry (build.ts), last on the page, as a reference is: in a box of the ink spanning the column's
+   width, at about the size of the lab's other entries, so that on a computer its lines stand as they are written; a
+   line too long for the box goes on under its field's value, and only a word longer than a whole line is broken. With
+   the page's script, a pill in its top corner copies it, the first lines running short of the pill rather than under
+   it. */
+.bibtex { position: relative; max-width: 100%; }
 #bibtex { padding: 18px 22px; border-radius: 14px; background: var(--ink); color: var(--paper); font-size: 0.75rem; text-align: left; white-space: pre-wrap; overflow-wrap: anywhere; }
 #bibtex .line { display: block; padding-left: 15ch; text-indent: -15ch; }
 .bibtex .copy { position: absolute; top: 12px; right: 12px; z-index: 1; width: 6.5rem; padding: 4px 12px; border: 0; border-radius: 999px; background: var(--surface); box-shadow: inset 0 0 0 2px var(--hairline); color: var(--heading); font: inherit; font-size: 0.8rem; font-weight: 700; line-height: 1.4; cursor: pointer; }
@@ -256,7 +256,7 @@ sup { line-height: 0; }
 .chart .tip b { display: flex; align-items: center; gap: 7px; margin-bottom: 1px; color: var(--heading); }
 .chart .tip svg { flex: none; width: 14px; height: 14px; overflow: visible; }
 .chart .tip span { display: block; font-variant-numeric: tabular-nums; }
-.chart figcaption { max-width: 46em; margin-top: 14px; font-size: 0.9rem; line-height: 1.5; }
+.chart figcaption { margin-top: 14px; font-size: 0.9rem; line-height: 1.5; }
 .chart figcaption p { margin: 0; text-wrap: pretty; }
 /* The dagger's note, smaller than the caption but in its ink, as a footnote is, legible on the wall. */
 .chart .footnote { margin-top: 6px; font-size: 0.8rem; }
@@ -268,7 +268,7 @@ sup { line-height: 0; }
 /* Sections. */
 main section { max-width: 1180px; margin: 0 auto; padding: 80px 32px 0; }
 /* A paragraph does not end on a word alone, where the browser can help it. */
-main section > p { max-width: 46em; text-wrap: pretty; }
+main section > p { text-wrap: pretty; }
 /* The abstract's two solve rates and its words in bold, in a shade of the accent dark enough to read on the wall, or
    where the wall is dark, the accent itself. */
 .highlight { color: var(--highlight); font-weight: 600; }
