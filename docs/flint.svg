@@ -120,10 +120,10 @@
   <circle cx="1122" cy="112" r="7" fill="#f2a03d"/>
   
   <circle cx="1122" cy="112" r="7" fill="none" stroke="#2c2622" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
-  <clipPath id="clip16"><rect x="1116" y="220" width="12" height="18" rx="3" /></clipPath>
-  <rect x="1116" y="220" width="12" height="18" rx="3" fill="#4b5468"/>
+  <clipPath id="clip16"><rect x="1116" y="190" width="12" height="48" rx="3" /></clipPath>
+  <rect x="1116" y="190" width="12" height="48" rx="3" fill="#4b5468"/>
   
-  <rect x="1116" y="220" width="12" height="18" rx="3" fill="none" stroke="#2c2622" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+  <rect x="1116" y="190" width="12" height="48" rx="3" fill="none" stroke="#2c2622" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
   <clipPath id="clip17"><rect x="1076" y="138" width="92" height="58" rx="22" /></clipPath>
   <rect x="1076" y="138" width="92" height="58" rx="22" fill="#eef0f2"/>
   <g clip-path="url(#clip17)"><rect x="1076" y="180" width="92" height="20" rx="0" fill="#c3c5c6"/></g>

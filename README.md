@@ -3,17 +3,19 @@
 # Flint: Benchmarking Embodied Fluid Intelligence
 
 [![Project Page](https://img.shields.io/badge/Project-Page-green)](https://apple-aiml-research.github.io/ml-flint/)
+[![arXiv](https://img.shields.io/badge/arXiv-2612.29393-b31b1b.svg)](https://arxiv.org/abs/2612.29393)
 
-We study embodied fluid intelligence. We present Flint, a benchmark of 283 tasks, validated to be unfamiliar,
-nontrivial, and solvable. Each task is a physical puzzle staged in an immersive environment. The agent perceives the
-environment from first-person perspective, using vision, with no privileged information. The agent must infer the
-environment’s objective from the layout and appearance of the environment itself – and then achieve the objective by
-physically manipulating the environment’s mechanisms. Our experimental results indicate that embodied fluid intelligence
-in frontier models has undergone a dramatic transformation. The success rate of frontier models on Flint went from 25.6%
-for Claude Opus 4.8 (released in late May 2026) to 98.1% for Gemini 4 Neon (released in November 2026) – **a 39x
-reduction in failure rate in six months**. In comparison, human testers solved 92.9% of Flint environments on average.
-We perform extensive analyses that shed light on this transformation and highlight opportunities for further advancing
-embodied fluid intelligence.
+We study embodied fluid intelligence, the capacity to efficiently infer and exploit the actionable structure of an
+unfamiliar environment from first-person perspective in immersive three-dimensional environments. We present Flint,
+a benchmark of 283 tasks, validated to be unfamiliar, nontrivial, and solvable. Each task is a physical puzzle staged
+in an immersive environment. The agent perceives the environment from first-person perspective, using vision, with no
+privileged information. The agent must infer the environment’s objective from the layout and appearance of the
+environment itself – and then achieve the objective by physically manipulating the environment’s mechanisms. Our
+experimental results indicate that embodied fluid intelligence in frontier models has undergone a dramatic
+transformation. The success rate of frontier models on Flint went from 25.6% for Claude Opus 4.8 (released in late May
+2026) to 98.1% for Gemini 4 Neon (released in November 2026) – **a 39x reduction in failure rate in six months**. In
+comparison, human testers solved 92.9% of Flint environments on average. We perform extensive analyses that shed light
+on this transformation and highlight opportunities for further advancing embodied fluid intelligence.
 
 ![A room from each of Flint's 23 families of mechanism: ratchets and clutches, patterns and rules, belts and chains, springs, finding the way, circuits, light and mirrors, fire, planning in tight spaces, water, building and stacking, cranes and grippers, pulleys and winches, locks and linkages, cams and linkages, rolling balls, gears and cranks, hydraulics, turning and folding, levers and weights, maps and models, screws and wedges, and tools and reach](docs/teaser.jpg)
 

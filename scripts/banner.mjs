@@ -225,7 +225,7 @@ function robot({ cx, floor, scale = 1 }) {
   ${toon({ shape: rect({ x: cx - 18, y: bodyTop + 22, width: 36, height: 30, radius: 6 }), color: shade({ color: BODY, amount: 0.18 }) })}
   <path d="M${cx} ${headY - 34} V${headY - 56}" stroke="${INK}" stroke-width="4"/>
   ${toon({ shape: circle({ cx, cy: headY - 60, r: 7 }), color: GOAL })}
-  ${toon({ shape: rect({ x: cx - 6, y: bodyTop - 14, width: 12, height: 18, radius: 3 }), color: BODY })}
+  ${toon({ shape: rect({ x: cx - 6, y: bodyTop - 44, width: 12, height: 48, radius: 3 }), color: BODY })}
   ${toon({ shape: rect({ x: cx - 46, y: headY - 34, width: 92, height: 58, radius: 22 }), color: SHELL, shadow: rect({ x: cx - 46, y: headY + 8, width: 92, height: 20, radius: 0 }) })}
   ${toon({ shape: rect({ x: cx - 34, y: headY - 22, width: 68, height: 30, radius: 12 }), color: GLASS, outline: 3 })}
   <path d="M${cx - 22} ${headY - 4} q8 -10 16 0 M${cx + 6} ${headY - 4} q8 -10 16 0" fill="none" stroke="${EYES}" stroke-width="5" stroke-linecap="round"/>` });
